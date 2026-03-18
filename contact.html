@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - VRES - Vancouver Region Educational Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-text">VRES</span>
+                    <span class="logo-tagline">Vancouver Region Educational Services</span>
+                    <span class="logo-project">Final Project of Team 3 for BUSI 660 Section 27</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section-light">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <h2>Send us a Message</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">-- Select a Subject --</option>
+                                <option value="volunteer">Volunteer Inquiry</option>
+                                <option value="donation">Donation Inquiry</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="program">Program Information</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="feedback">Feedback or Suggestion</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="subscribe" name="subscribe">
+                            <label for="subscribe" class="checkbox-label">I'd like to subscribe to VRES updates and news</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-section">
+                    <h2>Contact Information</h2>
+                    
+                    <div class="contact-card">
+                        <h3>📍 Office Address</h3>
+                        <p>8711 Alexandra Rd<br>Richmond, BC V6X 1C3<br>Canada</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>📞 Phone</h3>
+                        <p><a href="tel:+1-778-9198737">778-919-8737</a></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:info@vancouvereducation.org">info@vancouvereducation.org</a></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>🕐 Office Hours</h3>
+                        <p>Monday - Friday<br>9:00 AM - 5:00 PM PT</p>
+                        <p style="font-size: 0.9em; margin-top: 10px; color: #666;">Closed on weekends and holidays</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>🔐 Charity Information</h3>
+                        <p>Registration Number:<br>798822565RR0001</p>
+                    </div>
+
+                    <div class="contact-card social-contact">
+                        <h3>Follow Us</h3>
+                        <div class="social-links-large">
+                            <a href="https://www.instagram.com/vancouver.education.services/" target="_blank" class="social-button">Instagram</a>
+                            <a href="https://x.com/vancouver_res" target="_blank" class="social-button">Twitter</a>
+                            <a href="https://ca.pinterest.com/vresyorkeducation/" target="_blank" class="social-button">Pinterest</a>
+                            <a href="http://www.tiktok.com/@vresyorkeducation" target="_blank" class="social-button">TikTok</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Department Contacts -->
+    <section class="section-dark">
+        <div class="container">
+            <div class="section-title">
+                <h2>Reach the Right Department</h2>
+            </div>
+            <div class="departments-grid">
+                <div class="department">
+                    <h3>🤝 Volunteer Coordinator</h3>
+                    <p><a href="mailto:info@vancouvereducation.org">info@vancouvereducation.org</a></p>
+                    <p>Have questions about volunteering? We're here to help match you with the right role.</p>
+                </div>
+
+                <div class="department">
+                    <h3>💰 Development & Donor Relations</h3>
+                    <p><a href="mailto:info@vancouvereducation.org">info@vancouvereducation.org</a></p>
+                    <p>Interested in supporting VRES financially? Let's discuss partnership opportunities.</p>
+                </div>
+
+                <div class="department">
+                    <h3>📚 Program Inquiries</h3>
+                    <p><a href="mailto:info@vancouvereducation.org">info@vancouvereducation.org</a></p>
+                    <p>Questions about our STEAM, language, or youth programs? We can provide detailed information.</p>
+                </div>
+
+                <div class="department">
+                    <h3>🤝 Partnerships & Affiliates</h3>
+                    <p><a href="mailto:info@vancouvereducation.org">info@vancouvereducation.org</a></p>
+                    <p>Want to partner with VRES? We're open to collaboration and community engagement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Response Time -->
+    <section class="section-light">
+        <div class="container">
+            <div class="response-info">
+                <h3>Response Time</h3>
+                <p>We typically respond to inquiries within 2-3 business days. If your matter is urgent, please call us directly at <strong>778-919-8737</strong> during business hours (Monday-Friday, 9am-5pm PT).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (placeholder) -->
+    <section class="section-dark">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Location</h2>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2609.1282929159737!2d-123.0858!3d49.1863!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5486b6a6a6a6a6a7%3A0x0!2s8711%20Alexandra%20Rd%2C%20Richmond%2C%20BC%20V6X%201C3!5e0!3m2!1sen!2sca!4v1234567890" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <h3>How long does it take to become a volunteer?</h3>
+                    <p>Once you submit an application, our volunteer coordinator will review it and contact you within 2-3 business days. After an initial conversation, most volunteers can start within 1-2 weeks.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Are donations tax-deductible?</h3>
+                    <p>Yes! All donations to VRES are tax-deductible. We're a registered charity (ID: 798822565RR0001), and we provide official tax receipts for donations of $10 or more.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What programs are available to students?</h3>
+                    <p>We offer language programs, STEAM education, youth workshops focused on career and life skills, and community membership opportunities. Visit our Programs page for detailed information.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I volunteer remotely?</h3>
+                    <p>Yes! Many volunteer roles can be done remotely, including social media, content creation, data analysis, and web design. Others require in-person participation. We can discuss options based on your preferences.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How is my personal information handled?</h3>
+                    <p>We take privacy seriously. Information collected through contact forms is used only for communication purposes and never shared with third parties without consent.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Does VRES offer scholarships or student aid?</h3>
+                    <p>VRES is committed to free and affordable education. Contact us directly to discuss options for accessing our programs if cost is a barrier.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Get In Touch?</h2>
+            <p>Have a specific interest? Jump straight to volunteering or making a donation</p>
+            <div class="cta-buttons">
+                <a href="volunteer.html" class="btn btn-primary">Explore Volunteer Opportunities</a>
+                <a href="donate.html" class="btn btn-secondary">Make a Donation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>VRES</h4>
+                    <p>Vancouver Region Educational Services</p>
+                    <p>Committed to free and affordable educational services for all.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 8711 Alexandra Rd, Richmond, BC V6X 1C3</p>
+                    <p>📞 <a href="tel:+1-778-9198737">778-919-8737</a></p>
+                    <p>📧 <a href="mailto:info@vancouvereducation.org">info@vancouvereducation.org</a></p>
+                    <p>🕐 Mon-Fri: 9am - 5pm PT</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/vancouver.education.services/" target="_blank">Instagram</a>
+                        <a href="https://x.com/vancouver_res" target="_blank">Twitter</a>
+                        <a href="https://ca.pinterest.com/vresyorkeducation/" target="_blank">Pinterest</a>
+                        <a href="http://www.tiktok.com/@vresyorkeducation" target="_blank">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vancouver Region Educational Services. Charity ID: 798822565RR0001</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
